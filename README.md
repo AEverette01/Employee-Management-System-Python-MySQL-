@@ -1,2 +1,2 @@
 # Employee-Management-System-Python-MySQL-
-Web-based Employee Management System built with Python and MySQL featuring user authentication, CRUD operations, and role-based access control (RBAC).
+A full-featured Employee Management System powered by Python and MySQL. Supports secure user authentication, role-based access control (RBAC), and complete CRUD workflows for managing employee records.
